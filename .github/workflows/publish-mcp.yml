@@ -15,31 +15,19 @@ jobs:
 
     env:
       MCP_PUBLISHER_VERSION: v1.8.26
+      MCP_PUBLISHER_SHA256: 0236fbded8db89b856ac1497158895350e29343e57d6106647ee30cd570af2e6
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Install Sigstore Cosign
-        uses: sigstore/cosign-installer@v3
-
       - name: Download and verify mcp-publisher
         run: |
           set -euo pipefail
-          os="$(uname -s | tr '[:upper:]' '[:lower:]')"
-          arch="$(uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/')"
-          archive="mcp-publisher_${os}_${arch}.tar.gz"
-          base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
-
-          curl --fail --location --silent --show-error --output "${archive}" "${base_url}/${archive}"
-          curl --fail --location --silent --show-error --output "${archive}.sigstore.json" "${base_url}/${archive}.sigstore.json"
-
-          cosign verify-blob \
-            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
-            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
-            --bundle "${archive}.sigstore.json" \
-            "${archive}"
-
+          archive="mcp-publisher_linux_amd64.tar.gz"
+          url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}/${archive}"
+          curl --fail --location --silent --show-error --output "${archive}" "${url}"
+          echo "${MCP_PUBLISHER_SHA256}  ${archive}" | sha256sum -c -
           tar -xzf "${archive}"
 
       - name: Validate server.json
