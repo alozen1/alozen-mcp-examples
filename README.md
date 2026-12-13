@@ -1,4 +1,5 @@
 # AloZen Remote MCP — Examples & Client Setup
+[![mcptry](https://mcptry.com/badge/io.github.alozen1/alozen)](https://mcptry.com/servers/io.github.alozen1/alozen)
 
 Official integration examples, client configurations, and MCP Registry manifest (`server.json`) for the **AloZen Remote MCP Server** (`https://dashboard.alozen.de/mcp`).
 
