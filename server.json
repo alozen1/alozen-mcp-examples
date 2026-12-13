@@ -6,9 +6,28 @@
   "websiteUrl": "https://alozen.de/",
   "repository": {
     "url": "https://github.com/alozen1/alozen-mcp-examples",
-    "source": "github"
+    "source": "github",
+    "id": "1494405932"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "icons": [
+    {
+      "src": "https://alozen.de/brand/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    },
+    {
+      "src": "https://alozen.de/brand/favicon-96.png",
+      "mimeType": "image/png",
+      "sizes": ["96x96"]
+    },
+    {
+      "src": "https://alozen.de/brand/zeichen-auf-dunkel.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"],
+      "theme": "dark"
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
