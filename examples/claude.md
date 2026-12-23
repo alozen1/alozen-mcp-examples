@@ -25,7 +25,7 @@ If your Claude workspace uses custom Remote MCP connectors:
 
 ## Example Prompts
 
-- *"Delegate a task to my AloZen digital employee to summarize all open customer inquiries from today."*
+- *"Delegate a task to my AloZen digital office employee to summarize all open customer inquiries from today."*
 - *"Ask AloZen to check the status of open customer follow-ups and list any items waiting for my approval."*
 - *"Check the current status of AloZen task `<auftrag_id>`."*
 
@@ -35,5 +35,5 @@ If your Claude workspace uses custom Remote MCP connectors:
 
 | Tool | Mode | Purpose |
 |---|---|---|
-| `auftrag_geben` | Write / Action | Delegates an operational task to your AloZen digital employee within your business's rules and approval gates. Returns a UUID `auftrag_id`. |
+| `auftrag_geben` | Write / Action | Delegates an operational task to your AloZen digital office employee within your business's rules and approval gates. Returns a UUID `auftrag_id`. |
 | `auftrag_ansehen` | Read-only | Retrieves live status, results, and open questions for an existing `auftrag_id`. |

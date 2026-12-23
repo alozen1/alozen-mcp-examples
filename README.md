@@ -7,7 +7,7 @@ Official integration examples, client configurations, and MCP Registry manifest 
 
 [AloZen](https://alozen.de/) is a cross-industry B2B digital office employee for small and medium-sized businesses (SMEs / KMU). It handles customer service across **Phone**, **WhatsApp Business** (official Meta Cloud API), **Email**, **Webchat**, and **Social Media**, and executes internal office tasks in the software a business already uses.
 
-Through the **AloZen Remote MCP Server**, authorized business owners and team members can delegate tasks to their AloZen digital employee and check live task status directly from **Claude**, **Google Gemini CLI**, or any MCP-compatible client supporting **Streamable HTTP + OAuth 2.1**.
+Through the **AloZen Remote MCP Server**, authorized business owners and team members can delegate tasks to their AloZen digital office employee and check live task status directly from **Claude**, **Google Gemini CLI**, or any MCP-compatible client supporting **Streamable HTTP + OAuth 2.1**.
 
 ---
 
@@ -25,7 +25,7 @@ Through the **AloZen Remote MCP Server**, authorized business owners and team me
 
 | Tool | Mode | Description |
 |---|---|---|
-| `auftrag_geben` | Write / Action | Delegates an operational office task to your AloZen digital employee within your business's rules and approval gates. Returns a UUID `auftrag_id`. |
+| `auftrag_geben` | Write / Action | Delegates an operational office task to your AloZen digital office employee within your business's rules and approval gates. Returns a UUID `auftrag_id`. |
 | `auftrag_ansehen` | Read-only | Reads live status, result, and open questions for an existing `auftrag_id`. |
 
 ---
